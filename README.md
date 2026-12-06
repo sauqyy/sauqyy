@@ -18,9 +18,9 @@ Mahasiswa **Teknologi Sains Data di Universitas Airlangga**. Saya membangun webs
 
 ### Yang saya pakai
 
-**Web:** Next.js, React, TypeScript, Tailwind CSS, Supabase, Flask
-**Data:** Python, Jupyter, TensorFlow/Keras, scikit-learn, Prophet
-**Desain & video:** UI/UX, Canva, After Effects, Sony Vegas, CapCut
+- **Web:** Next.js, React, TypeScript, Tailwind CSS, Supabase, Flask
+- **Data:** Python, Jupyter, TensorFlow/Keras, scikit-learn, Prophet
+- **Desain & video:** UI/UX, Canva, After Effects, Sony Vegas, CapCut
 
 ### Kontak
 
